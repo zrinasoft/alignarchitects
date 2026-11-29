@@ -23,7 +23,7 @@ export function Hero() {
 
   return (
     <section className="relative isolate overflow-hidden bg-black pt-16 text-paper">
-      {/* radiograph backdrop */}
+      {/* aligner photo backdrop */}
       <motion.div
         aria-hidden
         className="absolute inset-0 -z-10"
@@ -32,12 +32,12 @@ export function Hero() {
         transition={{ duration: 2.2, ease: EASE }}
       >
         <Image
-          src="/images/xray-panoramic-dark.webp"
+          src="/images/clear-aligner-hand-dark.webp"
           alt=""
           fill
           priority
           sizes="100vw"
-          className="object-cover object-[60%_45%] opacity-80"
+          className="object-cover object-[80%_50%] opacity-80"
         />
       </motion.div>
 

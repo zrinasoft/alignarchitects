@@ -12,8 +12,8 @@ lift their copy, claims, photos, or layout one-to-one.
 
 ## Patterns we adopted (home redesign, 2026-11-23)
 
-- **Dark photographic hero**: `public/images/xray-panoramic-dark.webp` (a crop of our licensed
-  panoramic X-ray photo, converted to grayscale with crushed levels), a slow teal scan-line sweep,
+- **Dark photographic hero**: `public/images/clear-aligner-hand-dark.webp` (B&W clear aligner on
+  black, mirrored so the aligner sits right of the headline), a slow teal scan-line sweep,
   and a verified-facts strip inside the hero.
 - **Clear section rhythm**: every section has its own background. Dark hero → white strip → teal
   tint → white → dark stats → white → dark videos → paper → tint → teal CTA → dark footer.

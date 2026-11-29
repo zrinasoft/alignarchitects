@@ -28,7 +28,8 @@ which stay in the repo as sources but aren't referenced).
 
 | Image                                           | Used in                                           |
 | ----------------------------------------------- | ------------------------------------------------- |
-| `xray-panoramic-dark` (derived)                 | **Home hero** backdrop: crop of the panoramic X-ray photo, grayscale + crushed levels |
+| `clear-aligner-hand-dark`                       | **Home hero** backdrop: B&W clear aligner on black, mirrored so the aligner sits right |
+| `xray-panoramic-dark` (derived)                 | Unused (former home hero backdrop) |
 | `gloved-hands-holding-clear-dental-aligner`     | Home → intro collage inset, Aligner service card · Services → Aligner block |
 | `dentist-analyzing-panoramic-child-dental-xray` | Home → Implant service card · Services → Implant block |
 | `dental-technician-designing-3d-crown`          | Home → intro collage, Crown & Bridge card · Services → Crown block · Workflow hero |
