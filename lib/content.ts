@@ -78,8 +78,8 @@ export const INTRO = {
     "Designs to your software, libraries, and parameters",
     "Transparent status from intake to delivery",
   ],
-  image: "/images/dental-technician-designing-3d-crown.webp",
-  imageAlt: "Dental technician designing a 3D crown on a large monitor",
+  image: "/images/clear-aligner-blue-render.webp",
+  imageAlt: "Clear aligner tray on a blue background",
   insetImage: "/images/gloved-hands-holding-clear-dental-aligner.webp",
   insetAlt: "Gloved hands presenting a clear aligner tray",
 };

@@ -32,7 +32,8 @@ which stay in the repo as sources but aren't referenced).
 | `xray-panoramic-dark` (derived)                 | Unused (former home hero backdrop) |
 | `gloved-hands-holding-clear-dental-aligner`     | Home → intro collage inset, Aligner service card · Services → Aligner block |
 | `dentist-analyzing-panoramic-child-dental-xray` | Home → Implant service card · Services → Implant block |
-| `dental-technician-designing-3d-crown`          | Home → intro collage, Crown & Bridge card · Services → Crown block · Workflow hero |
+| `clear-aligner-blue-render`                     | Home → intro collage (main image) |
+| `dental-technician-designing-3d-crown`          | Home → Crown & Bridge card · Services → Crown block · Workflow hero |
 | `dental-prosthetic-bridge-and-3d-model`         | Home → Denture card, "Why us" photo · Services → Denture block · About hero |
 | `endodontic-file-dental-handpiece-closeup`      | Services hero                                     |
 | `hexagonal-metal-mesh-pattern-closeup`          | Home → dark stats band texture (grayscale WebP)   |

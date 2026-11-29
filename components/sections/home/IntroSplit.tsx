@@ -20,7 +20,7 @@ export function IntroSplit() {
                 alt={INTRO.imageAlt}
                 fill
                 sizes="(min-width: 1024px) 40vw, 90vw"
-                className="object-cover object-[70%_50%]"
+                className="object-cover object-center"
               />
             </div>
             <div className="absolute bottom-0 right-0 aspect-square w-[42%] overflow-hidden rounded-2xl border-[6px] border-teal-50 shadow-lift">
