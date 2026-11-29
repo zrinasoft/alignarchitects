@@ -34,7 +34,8 @@ which stay in the repo as sources but aren't referenced).
 | `dentist-analyzing-panoramic-child-dental-xray` | Home → Implant service card · Services → Implant block |
 | `clear-aligner-blue-render`                     | Home → intro collage (main image) |
 | `dental-technician-designing-3d-crown`          | Home → Crown & Bridge card · Services → Crown block · Workflow hero |
-| `dental-prosthetic-bridge-and-3d-model`         | Home → Denture card, "Why us" photo · Services → Denture block · About hero |
+| `digital-full-denture-design`                   | Home → Denture card · Services → Denture block |
+| `dental-prosthetic-bridge-and-3d-model`         | Home → "Why us" photo · About hero |
 | `endodontic-file-dental-handpiece-closeup`      | Services hero                                     |
 | `hexagonal-metal-mesh-pattern-closeup`          | Home → dark stats band texture (grayscale WebP)   |
 | `abstract-teal-fractal-burst-background`        | Contact hero (bg texture)                         |

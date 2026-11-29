@@ -169,8 +169,8 @@ export const SERVICES: Service[] = [
       "Files ready for printing or milling",
     ],
     audience: "Dental labs & clinics",
-    image: "/images/dental-prosthetic-bridge-and-3d-model.webp",
-    imageAlt: "3D-printed dental arch model alongside a ceramic prosthetic set",
+    image: "/images/digital-full-denture-design.webp",
+    imageAlt: "Digital design of a full upper and lower denture set on scanned arch models",
   },
 ];
 
