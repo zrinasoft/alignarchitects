@@ -31,7 +31,8 @@ which stay in the repo as sources but aren't referenced).
 | `clear-aligner-hand-dark`                       | **Home hero** backdrop: B&W clear aligner on black, mirrored so the aligner sits right |
 | `xray-panoramic-dark` (derived)                 | Unused (former home hero backdrop) |
 | `gloved-hands-holding-clear-dental-aligner`     | Home → intro collage inset, Aligner service card · Services → Aligner block |
-| `dentist-analyzing-panoramic-child-dental-xray` | Home → Implant service card · Services → Implant block |
+| `implant-bridge-cad-design`                     | Home → Implant service card · Services → Implant block |
+| `dentist-analyzing-panoramic-child-dental-xray` | Unused (former Implant image) |
 | `clear-aligner-blue-render`                     | Home → intro collage (main image) |
 | `dental-technician-designing-3d-crown`          | Home → Crown & Bridge card · Services → Crown block · Workflow hero |
 | `digital-full-denture-design`                   | Home → Denture card · Services → Denture block |

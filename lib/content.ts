@@ -133,8 +133,8 @@ export const SERVICES: Service[] = [
       "Files ready for milling or printing",
     ],
     audience: "Implantologists & dental labs",
-    image: "/images/dentist-analyzing-panoramic-child-dental-xray.webp",
-    imageAlt: "Dental professional reviewing a panoramic digital X-ray for implant planning",
+    image: "/images/implant-bridge-cad-design.webp",
+    imageAlt: "CAD design of a full-arch implant-supported bridge on six implant abutments",
   },
   {
     id: "crown-design",
