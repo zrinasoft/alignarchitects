@@ -7,7 +7,7 @@ export const SITE_URL = "https://alignarchitects.site";
 export const DEFAULT_TITLE = `${SITE.name} — Digital Dentistry & Precision Design`;
 
 export const DEFAULT_DESCRIPTION =
-  "Clear aligner, implant, crown, and denture design from your digital scans — plus white-label manufacturing and plan QC. Built for dental professionals.";
+  "Clear aligner, implant, crown & bridge, and denture design from your scans, plus white-label aligners and treatment-plan QC.";
 
 /** 1200×630 social preview card (public/og-image.jpg). */
 export const OG_IMAGE = {

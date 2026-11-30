@@ -12,7 +12,7 @@ export const metadata: Metadata = pageMetadata({
   title: "About",
   path: "/about/",
   description:
-    "A decade of clinical-grade aligner treatment planning, with collaborations across Straumann, Zenyum, and Softsmile. Meet the precision partner behind AlignArchitect.",
+    "10+ years of aligner treatment planning, with collaborations across Straumann, Zenyum, and Softsmile.",
 });
 
 const CAPABILITIES = [

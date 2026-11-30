@@ -12,7 +12,7 @@ export const metadata: Metadata = pageMetadata({
   title: "Digital Workflow",
   path: "/workflow/",
   description:
-    "How AlignArchitect works: a disciplined intake → planning → quality control → delivery pipeline that keeps every aligner and restorative case predictable.",
+    "Intake → planning → quality control → delivery: the workflow that keeps every aligner and restorative case predictable.",
 });
 
 const SLAS = [

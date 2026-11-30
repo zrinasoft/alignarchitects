@@ -12,7 +12,7 @@ export const metadata: Metadata = pageMetadata({
   title: "Contact",
   path: "/contact/",
   description:
-    "Request a consult with AlignArchitect. Tell us about your practice, lab, or aligner brand and the treatment planning, QC, manufacturing, or restorative work you need.",
+    "Request a consult. Tell us about your practice, lab, or aligner brand and the design, QC, or manufacturing work you need.",
 });
 
 const INCLUDE = [

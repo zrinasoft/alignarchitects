@@ -15,7 +15,7 @@ export const metadata: Metadata = pageMetadata({
   title: "Services",
   path: "/services/",
   description:
-    "Aligner, implant, crown & bridge, and denture design — the four digital-design services behind AlignArchitect. Send us your scans; we return accurate, production-ready design.",
+    "Aligner, implant, crown & bridge, and denture design. Send us your scans; we return accurate, production-ready design.",
 });
 
 export default function ServicesPage() {
