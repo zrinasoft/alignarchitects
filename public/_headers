@@ -1,0 +1,14 @@
+# Cloudflare Pages response headers (copied into ./out by the static export).
+# Hashed Next.js build assets never change — cache them for a year.
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Photos/logos aren't content-hashed; cache for 30 days.
+/images/*
+  Cache-Control: public, max-age=2592000
+
+/favicon/*
+  Cache-Control: public, max-age=2592000
+
+/og-image.jpg
+  Cache-Control: public, max-age=86400

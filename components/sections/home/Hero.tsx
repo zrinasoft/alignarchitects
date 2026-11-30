@@ -14,6 +14,16 @@ const item = {
 };
 
 /**
+ * Slide-only entrance for the headline + lede. These are the LCP candidates, so
+ * they must not start at opacity 0: the server HTML would keep them invisible
+ * until JS hydrates, which delayed LCP by ~2.5s on mobile.
+ */
+const slide = {
+  hidden: { y: 22 },
+  show: { y: 0, transition: { duration: 0.7, ease: EASE } },
+};
+
+/**
  * Dark, full-bleed hero: a processed panoramic radiograph as the backdrop, a slow
  * teal "scan line" sweeping across it, and the verified fact strip anchored at
  * the bottom. Reduced motion: no zoom, no sweep.
@@ -74,7 +84,7 @@ export function Hero() {
           </motion.div>
 
           <motion.h1
-            variants={item}
+            variants={slide}
             className="mt-6 font-display text-display font-medium tracking-tight text-balance"
           >
             {HERO.titleLead}
@@ -83,7 +93,7 @@ export function Hero() {
             <span className="text-teal-300">{HERO.titleAccent}</span>
           </motion.h1>
 
-          <motion.p variants={item} className="mt-7 max-w-xl text-lede text-graphite-300">
+          <motion.p variants={slide} className="mt-7 max-w-xl text-lede text-graphite-300">
             {HERO.lede}
           </motion.p>
 

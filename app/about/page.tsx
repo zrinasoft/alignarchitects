@@ -129,7 +129,7 @@ export default function AboutPage() {
             {CAPABILITIES.map((c) => (
               <RevealItem key={c.title}>
                 <div className="flex h-full flex-col gap-2 rounded-xl border border-line bg-paper-raised p-7">
-                  <span className="label-mono text-teal-600">{c.title}</span>
+                  <span className="label-mono text-teal-700">{c.title}</span>
                   <p className="mt-1 text-graphite-600">{c.note}</p>
                 </div>
               </RevealItem>

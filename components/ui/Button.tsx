@@ -20,7 +20,7 @@ const variants: Record<Variant, string> = {
   primary:
     "bg-ink text-paper px-6 py-3 hover:bg-teal-700 hover:-translate-y-0.5 hover:shadow-lift",
   secondary:
-    "bg-teal text-white px-6 py-3 hover:bg-teal-600 hover:-translate-y-0.5 hover:shadow-glow",
+    "bg-teal-700 text-white px-6 py-3 hover:bg-ink hover:-translate-y-0.5 hover:shadow-glow",
   ghost:
     "border border-line-strong bg-transparent text-ink px-6 py-3 hover:border-ink hover:-translate-y-0.5",
   onDark:

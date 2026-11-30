@@ -13,7 +13,7 @@ export function Eyebrow({ children, className = "", marker = true, onDark = fals
   return (
     <span
       className={`label-mono inline-flex items-center gap-2.5 ${
-        onDark ? "text-teal-300" : "text-teal-600"
+        onDark ? "text-teal-300" : "text-teal-700"
       } ${className}`}
     >
       {marker && (

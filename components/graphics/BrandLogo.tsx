@@ -14,8 +14,8 @@ type BrandLogoProps = {
 };
 
 const SRC = {
-  horizontal: { src: "/images/logo-horizontal.png", width: 1212, height: 240 },
-  full: { src: "/images/logo-trim.png", width: 830, height: 582 },
+  horizontal: { src: "/images/logo-horizontal.webp", width: 404, height: 80 },
+  full: { src: "/images/logo-trim.webp", width: 320, height: 224 },
   mark: { src: "/images/logo-mark.png", width: 361, height: 338 },
 } as const;
 

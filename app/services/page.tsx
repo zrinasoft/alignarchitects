@@ -92,7 +92,7 @@ export default function ServicesPage() {
                     </ul>
 
                     <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
-                      <span className="label-mono text-graphite-400 normal-case tracking-wide">
+                      <span className="label-mono text-graphite-600 normal-case tracking-wide">
                         Built for: <span className="text-graphite-700">{s.audience}</span>
                       </span>
                       <Button href="/contact" variant="ghost" withArrow>

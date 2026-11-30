@@ -7,10 +7,16 @@
  *   parse even before the <style> block or the Tailwind/JS bundles apply.
  * - It is hidden by adding the `aa-hide` class (never removed from the DOM), so
  *   it never conflicts with React hydration.
- * - The inline script hides it on window `load` (after CSS + images, so no
- *   unstyled flash) with a minimum display time and a hard timeout cap, so it
- *   can never get stuck on screen.
+ * - In production the inline script hides it on `DOMContentLoaded`: the CSS is a
+ *   render-blocking <link>, so the page is already styled by then, and waiting
+ *   for window `load` (every image) was holding back LCP / Speed Index. In dev,
+ *   CSS is injected by JS, so it waits for `load` to avoid an unstyled flash.
+ *   A short minimum display time and a hard timeout cap mean it can never get
+ *   stuck on screen.
  */
+const READY_EVENT = process.env.NODE_ENV === "production" ? "DOMContentLoaded" : "load";
+const READY_STATE = process.env.NODE_ENV === "production" ? "interactive" : "complete";
+
 export function PageLoader() {
   return (
     <>
@@ -53,10 +59,10 @@ export function PageLoader() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             className="aa-logo"
-            src="/images/logo-trim.png"
+            src="/images/logo-trim.webp"
             alt="AlignArchitects"
-            width={830}
-            height={582}
+            width={320}
+            height={224}
             fetchPriority="high"
           />
           <div className="aa-bar">
@@ -66,7 +72,7 @@ export function PageLoader() {
       </div>
       <script
         dangerouslySetInnerHTML={{
-          __html: `(function(){var e=document.getElementById('aa-loader');if(!e)return;var s=Date.now(),MIN=450,CAP=6000,done=false;function hide(){if(done)return;done=true;var w=Math.max(0,MIN-(Date.now()-s));setTimeout(function(){e.classList.add('aa-hide');},w);}if(document.readyState==='complete'){hide();}else{window.addEventListener('load',hide);}setTimeout(hide,CAP);})();`,
+          __html: `(function(){var e=document.getElementById('aa-loader');if(!e)return;var s=Date.now(),MIN=300,CAP=4000,done=false;function hide(){if(done)return;done=true;var w=Math.max(0,MIN-(Date.now()-s));setTimeout(function(){e.classList.add('aa-hide');},w);}var r=document.readyState;if(r==='complete'||r==='${READY_STATE}'){hide();}else{(${READY_EVENT === "load" ? "window" : "document"}).addEventListener('${READY_EVENT}',hide);}setTimeout(hide,CAP);})();`,
         }}
       />
     </>

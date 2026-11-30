@@ -7,7 +7,7 @@ export function ServingStrip() {
     <section className="border-b border-line bg-white">
       <Container className="flex flex-col items-center justify-between gap-5 py-6 lg:flex-row">
         <div className="flex flex-wrap items-center justify-center gap-2">
-          <span className="mr-2 text-xs font-medium uppercase tracking-[0.16em] text-graphite-400">
+          <span className="mr-2 text-xs font-medium uppercase tracking-[0.16em] text-graphite-500">
             Serving
           </span>
           {SERVING.map((s) => (
@@ -21,7 +21,7 @@ export function ServingStrip() {
           ))}
         </div>
         <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
-          <span className="text-xs font-medium uppercase tracking-[0.16em] text-graphite-400">
+          <span className="text-xs font-medium uppercase tracking-[0.16em] text-graphite-500">
             Collaborated with
           </span>
           {SITE.partners.map((p) => (

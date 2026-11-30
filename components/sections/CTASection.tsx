@@ -24,7 +24,7 @@ export function CTASection({
   secondaryHref,
 }: CTASectionProps) {
   return (
-    <section className="relative isolate overflow-hidden bg-gradient-to-br from-teal-600 via-teal-700 to-ink text-white">
+    <section className="relative isolate overflow-hidden bg-gradient-to-br from-teal-700 via-teal-700 to-ink text-white">
       <Image
         src="/images/abstract-cyan-geometric-lines-background.webp"
         alt=""
@@ -43,9 +43,9 @@ export function CTASection({
       />
       <Container className="py-24 sm:py-28">
         <Reveal className="mx-auto flex max-w-3xl flex-col items-center text-center">
-          <span className="text-xs font-medium uppercase tracking-[0.2em] text-teal-100">{eyebrow}</span>
+          <span className="text-xs font-medium uppercase tracking-[0.2em] text-white">{eyebrow}</span>
           <h2 className="mt-5 font-display text-h1 font-medium tracking-tight text-balance">{title}</h2>
-          {body && <p className="mt-6 max-w-xl text-lede text-teal-50/90">{body}</p>}
+          {body && <p className="mt-6 max-w-xl text-lede text-white">{body}</p>}
           <div className="mt-10 flex flex-col gap-3 sm:flex-row">
             <Button href={primaryHref} variant="onDark" withArrow>
               {primaryLabel}

@@ -59,7 +59,7 @@ export default function WorkflowPage() {
             {SLAS.map((s) => (
               <div key={s.k} className="bg-paper-raised p-8">
                 <div className="font-display text-h3 font-medium text-ink tabular-nums">{s.v}</div>
-                <p className="mt-2 label-mono text-graphite-400 normal-case tracking-wide text-[0.72rem]">
+                <p className="mt-2 label-mono text-graphite-500 normal-case tracking-wide text-[0.72rem]">
                   {s.k}
                 </p>
               </div>

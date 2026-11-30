@@ -95,7 +95,7 @@ function ContactRow({
         {icon}
       </span>
       <span>
-        <span className="block label-mono text-graphite-400 normal-case tracking-wide text-[0.7rem]">
+        <span className="block label-mono text-graphite-500 normal-case tracking-wide text-[0.7rem]">
           {label}
         </span>
         <span className="block font-display text-base font-medium text-ink">{value}</span>

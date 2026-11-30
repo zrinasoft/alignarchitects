@@ -32,9 +32,9 @@ export function IntroSplit() {
                 className="object-cover"
               />
             </div>
-            <div className="absolute left-5 top-5 rounded-xl bg-teal px-5 py-4 text-white shadow-glow">
+            <div className="absolute left-5 top-5 rounded-xl bg-teal-700 px-5 py-4 text-white shadow-glow">
               <div className="font-display text-h2 font-medium leading-none">{SITE.yearsExperience}</div>
-              <div className="mt-1.5 text-xs font-medium uppercase tracking-[0.14em] text-white/85">
+              <div className="mt-1.5 text-xs font-medium uppercase tracking-[0.14em] text-white">
                 Years experience
               </div>
             </div>

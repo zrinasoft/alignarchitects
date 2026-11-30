@@ -220,7 +220,7 @@ export function ContactForm() {
                 .
               </p>
             )}
-            <p className="text-xs text-graphite-400">
+            <p className="text-xs text-graphite-500">
               We&apos;ll only use your details to respond to this request.
             </p>
           </motion.form>
@@ -233,7 +233,7 @@ export function ContactForm() {
 /* ── field primitives ─────────────────────────────────────────────────── */
 
 const inputCls = (hasError: boolean) =>
-  `mt-2 w-full rounded-lg border bg-paper px-4 py-3 text-sm text-ink placeholder:text-graphite-400 transition-colors focus:outline-none focus:ring-2 focus:ring-teal/40 ${
+  `mt-2 w-full rounded-lg border bg-paper px-4 py-3 text-sm text-ink placeholder:text-graphite-500 transition-colors focus:outline-none focus:ring-2 focus:ring-teal/40 ${
     hasError ? "border-red-400" : "border-line-strong focus:border-teal"
   }`;
 
@@ -249,7 +249,7 @@ function FieldLabel({
   return (
     <label htmlFor={htmlFor} className="text-sm font-medium text-ink">
       {label}
-      {optional && <span className="ml-1.5 text-xs font-normal text-graphite-400">(optional)</span>}
+      {optional && <span className="ml-1.5 text-xs font-normal text-graphite-500">(optional)</span>}
     </label>
   );
 }
@@ -324,7 +324,7 @@ function SelectField({
         value={value}
         aria-invalid={!!error}
         onChange={(e) => onChange(e.target.value)}
-        className={`${inputCls(!!error)} ${value ? "text-ink" : "text-graphite-400"}`}
+        className={`${inputCls(!!error)} ${value ? "text-ink" : "text-graphite-600"}`}
       >
         <option value="" disabled>
           {placeholder}

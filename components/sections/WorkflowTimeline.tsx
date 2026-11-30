@@ -69,8 +69,8 @@ function TimelineNode({ label }: { label: string }) {
       ref={ref}
       className={`absolute left-0 top-0 flex size-14 items-center justify-center rounded-full border font-display text-lg font-medium shadow-soft transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] sm:size-16 ${
         active
-          ? "scale-105 border-teal bg-teal text-white shadow-glow"
-          : "border-line bg-paper-raised text-teal-600"
+          ? "scale-105 border-teal-700 bg-teal-700 text-white shadow-glow"
+          : "border-line bg-paper-raised text-teal-700"
       }`}
     >
       {label}
