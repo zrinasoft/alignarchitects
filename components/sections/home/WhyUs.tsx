@@ -18,11 +18,11 @@ export function WhyUs() {
             />
             <Reveal small className="relative mt-10 min-h-[320px] flex-1 overflow-hidden rounded-2xl bg-black shadow-lift">
               <Image
-                src="/images/dental-prosthetic-bridge-and-3d-model.webp"
-                alt="3D-printed dental arch model above a ceramic prosthetic set"
+                src="/images/clear-aligner-on-teeth-render.webp"
+                alt="3D render of a clear aligner fitted over the upper teeth"
                 fill
                 sizes="(min-width: 1024px) 38vw, 100vw"
-                className="object-cover object-[50%_40%]"
+                className="object-cover object-center"
               />
             </Reveal>
           </div>

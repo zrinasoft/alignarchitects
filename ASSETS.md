@@ -36,7 +36,8 @@ which stay in the repo as sources but aren't referenced).
 | `clear-aligner-blue-render`                     | Home → intro collage (main image) |
 | `dental-technician-designing-3d-crown`          | Home → Crown & Bridge card · Services → Crown block · Workflow hero |
 | `digital-full-denture-design`                   | Home → Denture card · Services → Denture block |
-| `dental-prosthetic-bridge-and-3d-model`         | Home → "Why us" photo · About hero |
+| `clear-aligner-on-teeth-render`                 | Home → "Why us" photo |
+| `dental-prosthetic-bridge-and-3d-model`         | About hero |
 | `endodontic-file-dental-handpiece-closeup`      | Services hero                                     |
 | `hexagonal-metal-mesh-pattern-closeup`          | Home → dark stats band texture (grayscale WebP)   |
 | `abstract-teal-fractal-burst-background`        | Contact hero (bg texture)                         |
