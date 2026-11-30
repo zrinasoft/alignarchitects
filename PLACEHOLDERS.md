@@ -33,7 +33,7 @@ band (`app/workflow/page.tsx`), the footer, and the contact page.
   `METRICS.planTurnaround`, `METRICS.marketsServed`, and the workflow SLAs (see table above).
 
 ## Resolved from client content (2026-11-17)
-- `SITE.email` → `abdulmannan8947@gmail.com` and `SITE.phone` → `+92 300 9472143` (client-provided).
+- `SITE.email` → `info@alignarchitects.site` (updated 2026-11-30) and `SITE.phone` → `+92 300 9472143` (client-provided).
   Shown in the Footer (every page) and on Contact; `SITE.phoneHref` holds the tel: form.
 
 ## Other pre-launch checklist

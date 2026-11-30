@@ -11,10 +11,12 @@ export const SITE = {
   name: "AlignArchitect",
   tagline: "Precision digital dentistry & design",
   // Contact details — client-provided (2026-11-17).
-  email: "abdulmannan8947@gmail.com",
+  email: "info@alignarchitects.site",
   phone: "+92 300 9472143",
   /** Digits-only form for tel: links. Keep in sync with `phone`. */
   phoneHref: "+923009472143",
+  /** WhatsApp number, digits only (wa.me format). Assumed to be the same line as `phone`. */
+  whatsapp: "923009472143",
   responseTime: "Within 1 business day", // PROVISIONAL
   location: "Lahore, Punjab, Pakistan",
   founded: "2026",
@@ -46,6 +48,13 @@ export const NAV: NavLink[] = [
 ];
 
 /* ── Home: hero, audience strip, intro ───────────────────────────────── */
+
+/** Floating WhatsApp chat button (bottom-right on every page). */
+export const WHATSAPP = {
+  label: "Chat with us on WhatsApp",
+  /** Pre-filled first message when the chat opens. */
+  message: "Hi AlignArchitects, I'd like to discuss a case.",
+};
 
 export const HERO = {
   eyebrow: "Digital dentistry & design",
