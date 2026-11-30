@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { pageMetadata, DEFAULT_DESCRIPTION } from "@/lib/seo";
 import { Hero } from "@/components/sections/home/Hero";
 import { ServingStrip } from "@/components/sections/home/ServingStrip";
 import { IntroSplit } from "@/components/sections/home/IntroSplit";
@@ -9,6 +11,11 @@ import { WorkflowTeaser } from "@/components/sections/home/WorkflowTeaser";
 import { AudienceSplit } from "@/components/sections/home/AudienceSplit";
 import { PromoBanner } from "@/components/sections/PromoBanner";
 import { CTASection } from "@/components/sections/CTASection";
+
+export const metadata: Metadata = pageMetadata({
+  path: "/",
+  description: DEFAULT_DESCRIPTION,
+});
 
 // Section rhythm (backgrounds): dark hero → white strip → tint → white → dark stats →
 // white → dark videos → paper → tint → paper banner → teal CTA → dark footer.

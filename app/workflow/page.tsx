@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { Container } from "@/components/ui/Container";
 import { PageHero } from "@/components/sections/PageHero";
 import { CTASection } from "@/components/sections/CTASection";
@@ -7,11 +8,12 @@ import { Eyebrow } from "@/components/ui/Eyebrow";
 import { WorkflowTimeline } from "@/components/sections/WorkflowTimeline";
 import { METRICS } from "@/lib/content";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Digital Workflow",
+  path: "/workflow/",
   description:
     "How AlignArchitect works: a disciplined intake → planning → quality control → delivery pipeline that keeps every aligner and restorative case predictable.",
-};
+});
 
 const SLAS = [
   { k: "Intake to setup", v: METRICS.slaIntakeToSetup },

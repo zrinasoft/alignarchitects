@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { Container } from "@/components/ui/Container";
 import { PageHero } from "@/components/sections/PageHero";
 import { CTASection } from "@/components/sections/CTASection";
@@ -7,11 +8,12 @@ import { Reveal, RevealGroup, RevealItem } from "@/components/ui/Reveal";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { DIFFERENTIATORS, SITE } from "@/lib/content";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "About",
+  path: "/about/",
   description:
     "A decade of clinical-grade aligner treatment planning, with collaborations across Straumann, Zenyum, and Softsmile. Meet the precision partner behind AlignArchitect.",
-};
+});
 
 const CAPABILITIES = [
   { title: "Treatment planning", note: "Across leading clear-aligner systems" },

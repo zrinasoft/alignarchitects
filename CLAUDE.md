@@ -51,6 +51,7 @@ components/layout/    Header, Footer
 components/sections/  PageHero, CTASection, ContactForm, PromoBanner, WorkflowTimeline, sections/home/*
 lib/content.ts        ALL site copy (single source of truth)
 lib/motion.ts         shared Framer Motion variants
+lib/seo.ts            SITE_URL, OG image, pageMetadata() — every page's title/description/canonical/OG/Twitter
 ```
 
 ## Conventions

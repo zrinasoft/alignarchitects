@@ -1,9 +1,11 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Space_Grotesk, Inter, IBM_Plex_Mono } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { PageLoader } from "@/components/PageLoader";
+import { SITE } from "@/lib/content";
+import { SITE_URL, DEFAULT_TITLE, DEFAULT_DESCRIPTION, pageMetadata } from "@/lib/seo";
 
 const spaceGrotesk = Space_Grotesk({
   variable: "--font-space-grotesk",
@@ -25,29 +27,36 @@ const plexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://alignarchitect.com"),
+  metadataBase: new URL(SITE_URL),
+  // Site-wide defaults; each page overrides title/description/canonical/OG via pageMetadata().
+  ...pageMetadata({ path: "/", description: DEFAULT_DESCRIPTION }),
   title: {
-    default: "AlignArchitect — Digital Dentistry & Precision Design",
-    template: "%s · AlignArchitect",
+    default: DEFAULT_TITLE,
+    template: `%s · ${SITE.name}`,
   },
-  description:
-    "AlignArchitect designs clear aligners, implants, crowns, and dentures from your digital scans — with white-label manufacturing and treatment-plan QC. For dentists, dental labs, and aligner brands; 10+ years and full workflow transparency.",
+  applicationName: SITE.name,
   keywords: [
     "aligner treatment planning",
+    "clear aligner design",
     "white-label aligners",
-    "dental treatment plan QC",
-    "remote CAD/CAM",
-    "digital denture design",
     "private label clear aligners",
+    "dental treatment plan QC",
+    "implant design",
+    "crown and bridge design",
+    "digital denture design",
+    "remote CAD/CAM",
     "digital dentistry workflow",
   ],
-  openGraph: {
-    title: "AlignArchitect — Digital Dentistry & Precision Design",
-    description:
-      "Clear aligner, implant, crown, and denture design from your digital scans — plus white-label manufacturing and plan QC. Built for dental professionals.",
-    type: "website",
-    siteName: "AlignArchitect",
+  authors: [{ name: SITE.name, url: SITE_URL }],
+  creator: SITE.name,
+  publisher: SITE.name,
+  category: "Dental technology",
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
   },
+  formatDetection: { telephone: false, email: false, address: false },
   icons: {
     icon: [
       { url: "/favicon/favicon-32x32.png", sizes: "32x32", type: "image/png" },
@@ -56,6 +65,30 @@ export const metadata: Metadata = {
     apple: [{ url: "/favicon/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
   },
   manifest: "/favicon/site.webmanifest",
+};
+
+export const viewport: Viewport = {
+  themeColor: "#0b1220",
+};
+
+/** schema.org Organization — helps search engines show the brand, logo, and contact. */
+const ORGANIZATION_JSON_LD = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: SITE.name,
+  url: SITE_URL,
+  logo: `${SITE_URL}/favicon/android-chrome-512x512.png`,
+  image: `${SITE_URL}/og-image.jpg`,
+  description: DEFAULT_DESCRIPTION,
+  email: SITE.email,
+  telephone: SITE.phone,
+  foundingDate: SITE.founded,
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Lahore",
+    addressRegion: "Punjab",
+    addressCountry: "PK",
+  },
 };
 
 export default function RootLayout({
@@ -69,6 +102,10 @@ export default function RootLayout({
       className={`${spaceGrotesk.variable} ${inter.variable} ${plexMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-paper text-ink">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(ORGANIZATION_JSON_LD) }}
+        />
         <PageLoader />
         <Header />
         <main className="flex-1">{children}</main>

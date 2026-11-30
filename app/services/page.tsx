@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { Check } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { PageHero } from "@/components/sections/PageHero";
@@ -10,11 +11,12 @@ import { FramedImage } from "@/components/graphics/FramedImage";
 import { Button } from "@/components/ui/Button";
 import { SERVICES } from "@/lib/content";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Services",
+  path: "/services/",
   description:
     "Aligner, implant, crown & bridge, and denture design — the four digital-design services behind AlignArchitect. Send us your scans; we return accurate, production-ready design.",
-};
+});
 
 export default function ServicesPage() {
   return (

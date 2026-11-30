@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { Mail, Phone, Clock, MapPin } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { PageHero } from "@/components/sections/PageHero";
@@ -7,11 +8,12 @@ import { Reveal } from "@/components/ui/Reveal";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { SITE } from "@/lib/content";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Contact",
+  path: "/contact/",
   description:
     "Request a consult with AlignArchitect. Tell us about your practice, lab, or aligner brand and the treatment planning, QC, manufacturing, or restorative work you need.",
-};
+});
 
 const INCLUDE = [
   "The type of case or service you need",
